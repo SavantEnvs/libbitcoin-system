@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: block-view
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/block-view/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_block_view
+    libfuzzer: true
+    timeout: 5

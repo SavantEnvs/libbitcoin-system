@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: bitcoin-uri
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bitcoin-uri/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bitcoin_uri
+    libfuzzer: true
+    timeout: 5

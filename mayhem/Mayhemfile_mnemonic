@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: mnemonic
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mnemonic/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mnemonic
+    libfuzzer: true
+    timeout: 5

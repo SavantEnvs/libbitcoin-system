@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: x509
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/x509/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_x509
+    libfuzzer: true
+    timeout: 5

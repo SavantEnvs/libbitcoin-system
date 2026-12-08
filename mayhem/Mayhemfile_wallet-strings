@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: wallet-strings
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/wallet-strings/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_wallet_strings
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: tx-connect
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tx-connect/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tx_connect
+    libfuzzer: true
+    timeout: 5

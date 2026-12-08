@@ -1,0 +1,12 @@
+[node]
+name = foo # c
+port=8333
+limit=42
+flag=true
+peer=tcp://127.0.0.1:8333
+peer=[::1]:18333
+self=1.2.3.4:5
+url=http://example.com:80/path
+data=deadbeef
+list=a
+list=b

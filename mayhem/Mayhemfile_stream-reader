@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: stream-reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/stream-reader/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stream_reader
+    libfuzzer: true
+    timeout: 5

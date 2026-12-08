@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: radix
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/radix/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_radix
+    libfuzzer: true
+    timeout: 5

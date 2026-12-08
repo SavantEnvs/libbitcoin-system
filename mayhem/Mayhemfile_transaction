@@ -1,0 +1,9 @@
+project: savantenvs/libbitcoin-system
+target: transaction
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/transaction/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_transaction
+    libfuzzer: true
+    timeout: 5
